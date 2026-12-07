@@ -3,3 +3,4 @@ pandas
 numpy
 openpyxl
 git+https://github.com/rongardF/tvdatafeed.git
+tradingview-datafeed==2.1.1
